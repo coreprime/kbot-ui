@@ -1,9 +1,12 @@
 storybook-static/
 .storybook/
+stories/
+test/
 *.stories.js
 *.test.js
 *.spec.js
 __tests__/
 coverage/
+eslint.config.js
 vitest.config.*
 vite.config.*

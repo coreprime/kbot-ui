@@ -1,14 +1,18 @@
 {
   "name": "@coreprime/kbot-ui",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "KBot Studio UI chrome: ribbon, buttons, tabs, floating panels, sidebars, split panes, context menus.",
+  "license": "MIT",
   "main": "index.js",
   "exports": {
     ".": "./index.js",
     "./*": "./*.js"
   },
   "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "test": "node --test test/*.test.js",
+    "check": "npm run lint && npm run test",
     "storybook": "storybook dev -p 6006 --no-open",
     "build-storybook": "storybook build"
   },
@@ -18,11 +22,22 @@
     "preact": "^10.29.2"
   },
   "devDependencies": {
+    "@eslint/js": "^9.0.0",
     "@storybook/preact-vite": "^10.4.1",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
     "storybook": "^10.4.1",
     "vite": "^6.0.0"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coreprime/kbot-ui.git"
+  },
+  "homepage": "https://github.com/coreprime/kbot-ui",
+  "bugs": {
+    "url": "https://github.com/coreprime/kbot-ui/issues"
   }
 }
